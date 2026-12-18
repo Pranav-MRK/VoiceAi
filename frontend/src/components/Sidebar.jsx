@@ -16,7 +16,7 @@ const navigation = [
   { name: "Call History", path: "/calls", icon: Phone },
   { name: "Conversations", path: "/conversations", icon: MessagesSquare },
   { name: "Analytics", path: "/analytics", icon: ChartNoAxesCombined },
-  { name: "Agent Settings", path: "/settings", icon: Bot },
+  // { name: "Agent Settings", path: "/settings", icon: Bot },
 ];
 
 export default function Sidebar({ isOpen, onClose }) {
@@ -75,13 +75,13 @@ export default function Sidebar({ isOpen, onClose }) {
         </nav>
 
         <div className="border-t border-slate-100 p-4">
-          <NavLink
+          {/* <NavLink
             to="/settings"
             className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm text-slate-500 hover:bg-slate-50"
           >
             <Settings size={19} />
             Settings
-          </NavLink>
+          </NavLink> */}
 
           <div className="mt-4 rounded-xl bg-slate-50 p-3">
             <div className="flex items-center gap-2">
